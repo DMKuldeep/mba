@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HRM — 4 Credit · 5 Units × 4 hrs Record Pack</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="brand-lockup">
+      <a href="#home" class="brand" data-nav="home">Human Resource Management</a>
+      <span class="brand-tag">4 Credit · UGC Online Norms · 5×4 hrs Record</span>
+    </div>
+    <nav class="top-nav" aria-label="Primary">
+      <a href="#home" data-nav="home">Home</a>
+      <a href="#syllabus" data-nav="syllabus">Syllabus</a>
+      <a href="#record" data-nav="record">Lecture / Record</a>
+      <a href="#econtent" data-nav="econtent">E-Content</a>
+      <a href="#notes" data-nav="notes">Notes</a>
+      <a href="#questions" data-nav="questions">Exam Qs</a>
+      <a href="#cases" data-nav="cases">Cases</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="view-home" class="view is-active">
+      <div class="hero">
+        <p class="eyebrow">UGC DEB Table 3 · 4 Credits = 120 Hours</p>
+        <h1>Human Resource Management</h1>
+        <p class="lede">
+          Lecture-ready pack for recording: <strong>5 Units × 4 hours = 20 hours e-Tutorial</strong>.
+          Open any module, padho / bolo, aur record karo — same script students ko padha denge.
+        </p>
+        <div class="cta-row">
+          <button type="button" class="btn btn-primary" data-nav="record">Start Recording Scripts</button>
+          <button type="button" class="btn btn-ghost" data-nav="syllabus">UGC Syllabus Map</button>
+        </div>
+      </div>
+
+      <div class="home-stat-row" id="home-stats"></div>
+      <div class="quick-grid" id="unit-cards"></div>
+    </section>
+
+    <section id="view-syllabus" class="view">
+      <div class="page-head">
+        <h2>Syllabus — 4 Credit Course (5 Units)</h2>
+        <p>
+          Framed to
+          <a href="https://deb.ugc.ac.in/pdf/20200906.pdf" target="_blank" rel="noopener">UGC DEB / Online Mode norms (Table 3)</a>
+          and institutional plan of 14 teaching weeks with 1 hour/week live.
+        </p>
+      </div>
+
+      <div class="syllabus-meta">
+        <div><strong>Credits</strong><span>4 credits</span></div>
+        <div><strong>Total study hours</strong><span>120 hrs (30 × 4)</span></div>
+        <div><strong>Recorded e-Tutorial</strong><span>5 Units × 4 hrs = 20 hrs</span></div>
+        <div><strong>Live (planned)</strong><span>1 hr × 14 weeks</span></div>
+      </div>
+
+      <div class="assessment-block">
+        <h3>UGC Table 3 — Norms for Delivery (Online Mode) · 4 Credits</h3>
+        <p class="section-sub" id="credit-rule"></p>
+        <div class="table-wrap">
+          <table class="week-table" id="credit-table">
+            <thead>
+              <tr>
+                <th>Component</th>
+                <th>UGC norm</th>
+                <th>How we are framing</th>
+                <th>Hours</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+            <tfoot>
+              <tr>
+                <td colspan="3"><strong>Total hours of study</strong></td>
+                <td><strong id="credit-total-hours">120 hrs</strong></td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </div>
+
+      <div class="notice-box">
+        <h3>Faculty note</h3>
+        <p>
+          E-content for every topic must stay inside this syllabus framing.
+          Please stay in touch with <strong>Course Coordinators</strong> for clarifications, doubts,
+          and ideas while developing the <strong>3 quadrants</strong>.
+          Only <strong>1 hour a week</strong> is the interactive live component; rest of learning hours come from E-Content.
+          Semester presently planned for <strong>14 teaching weeks</strong> (UGC online table lists 12 weeks for 4 credits — Coordinators se confirm karein).
+        </p>
+      </div>
+
+      <div class="assessment-block">
+        <h3>Assessment workload (inside self-study / assessment band)</h3>
+        <ul class="assessment-list" id="assessment-list"></ul>
+        <p class="section-sub" id="effort-total"></p>
+      </div>
+
+      <ol class="syllabus-list" id="syllabus-list"></ol>
+
+      <div class="outcomes">
+        <h3>Learning Outcomes</h3>
+        <ul>
+          <li>Explain HRM foundations and strategic alignment of people practices</li>
+          <li>Apply job analysis, recruitment, selection and induction concepts</li>
+          <li>Design training / appraisal approaches and evaluate learning transfer</li>
+          <li>Analyse compensation, IR, grievance and discipline situations</li>
+          <li>Use labour-compliance awareness, HR metrics and contemporary HR trends in decisions</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="view-record" class="view">
+      <div class="page-head">
+        <h2>Lecture Scripts — Bolkar Record Karein</h2>
+        <p>
+          Total recording target: <strong>20 hours</strong> (5 × 4).
+          Left se unit/module chunein → script padhkar lecture do → same content students ko milta hai.
+        </p>
+      </div>
+      <div class="notes-layout record-layout">
+        <aside class="unit-nav" aria-label="Record modules">
+          <h2>Modules (20 hrs)</h2>
+          <ul id="record-nav-list"></ul>
+        </aside>
+        <article class="note-panel" id="record-panel">
+          <p class="placeholder">Select a module to open the speak-aloud lecture script.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="view-econtent" class="view">
+      <div class="page-head">
+        <h2>E-Content — 3 Quadrants</h2>
+        <p>
+          UGC Online: e-Tutorial 20 hrs + e-Content 20 hrs + self-study/assessment 44 hrs + live/forum mentoring.
+          Topic framing below matches the 5-unit syllabus.
+        </p>
+      </div>
+
+      <div class="notice-box">
+        <h3>Coordinator alignment</h3>
+        <p>
+          Develop e-content in 3 quadrants for each topic contained in the syllabus.
+          For any doubt or idea, stay in touch with the Course Coordinators.
+        </p>
+      </div>
+
+      <div class="quadrant-grid" id="quadrant-defs"></div>
+      <div class="delivery-meta" id="delivery-meta"></div>
+
+      <div class="section-block">
+        <h3>14-Week Calendar (institutional live plan)</h3>
+        <p class="section-sub">Live = 1 hr interactive only. Recording / watching e-Tutorial + forum carry the main load.</p>
+        <div class="table-wrap">
+          <table class="week-table" id="week-table">
+            <thead>
+              <tr>
+                <th>Week</th>
+                <th>Focus</th>
+                <th>Live (1 hr)</th>
+                <th>Record / tutorial focus</th>
+                <th>Forum*</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="section-sub">*UGC baseline discussion mentoring ≈ 2 hrs/week (confirm with Coordinators for 14-week rollout).</p>
+      </div>
+
+      <div class="section-block">
+        <h3>Unit-wise 3-Quadrant Framing</h3>
+        <div id="topic-quadrants" class="content-stack"></div>
+      </div>
+    </section>
+
+    <section id="view-notes" class="view">
+      <div class="notes-layout">
+        <aside class="unit-nav" aria-label="Units">
+          <h2>5 Units</h2>
+          <ul id="unit-nav-list"></ul>
+        </aside>
+        <article class="note-panel" id="note-panel">
+          <p class="placeholder">Select a unit for consolidated teaching notes.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="view-questions" class="view">
+      <div class="page-head">
+        <h2>Exam Questions Bank</h2>
+        <p>Mapped to the 5-unit, 4-credit syllabus.</p>
+      </div>
+      <div id="questions-panel" class="content-stack"></div>
+    </section>
+
+    <section id="view-cases" class="view">
+      <div class="page-head">
+        <h2>Teaching Cases</h2>
+        <p>Use in weekly live hour or discussion forum.</p>
+      </div>
+      <div id="cases-panel" class="content-stack"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>HRM 4-Credit Record Pack · UGC Online Norms (Table 3) · For faculty lecture recording</p>
+  </footer>
+
+  <script src="js/content.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
